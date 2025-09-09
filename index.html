@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CityCare Hospital</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #0a5275;
+      color: #fff;
+      padding: 15px 20px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav h1 {
+      font-size: 1.5em;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1em;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    .menu-toggle {
+      display: none;
+      font-size: 1.8em;
+      cursor: pointer;
+    }
+
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+      max-width: 600px;
+      margin: auto;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    section h2 {
+      color: #0a5275;
+      margin-bottom: 20px;
+    }
+
+
+    @media (max-width: 768px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        background: #0a5275;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        width: 200px;
+        text-align: right;
+        padding: 10px;
+      }
+
+      nav ul.showing {
+        display: flex;
+      }
+
+      .menu-toggle {
+        display: block;
+      }
+    }
+
+  </style>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <nav>
+    <h1>CityCare Hospital</h1>
+    <span class="menu-toggle" onclick="toggleMenu()">☰</span>
+    <ul id="menu">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Our Services</a></li>
+      <li><a href="#contact">Contact Us</a></li>
+      <li><a href="#faqs">FAQs</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero" id="home">
+    <div>
+      <h2>Welcome to CityCare Hospital</h2>
+      <p>Providing world-class healthcare with compassion and excellence for you and your family.</p>
+    </div>
+  </div>
+
+
+<section id="about" style="padding:40px; text-align:center; background:#f8f9fa;">
+  <h2>About Us</h2>
+  <p>At LA Medical Center, we are dedicated to delivering world-class healthcare with compassion and care.</p>
+  <p>Our team of experienced doctors and nurses use modern technology to ensure accurate diagnosis and effective treatment.</p>
+  <p>We offer a wide range of services, from emergency care to specialized surgeries and preventive health programs.</p>
+  <p>Our mission is to put patients first, creating a safe, welcoming, and supportive environment for every individual.</p>
+</section>
+
+ <!-- Our Services Section -->
+<section id="services" style="padding:40px; text-align:center; background:#f8f9fa;">
+  <h2>Our Services</h2>
+  <p>We provide a wide range of medical services to care for you and your family.</p>
+
+  <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(250px, 1fr)); gap:20px; margin-top:30px;">
+
+    <!-- Service 1 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://img.icons8.com/color/100/clinic.png" alt="Clinic" style="width:80px; margin-bottom:10px;">
+      <h3>General Clinic</h3>
+      <p>Comprehensive outpatient and inpatient services for all age groups.</p>
+    </div>
+
+    <!-- Service 2 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://img.icons8.com/color/100/pharmacy-shop.png" alt="Pharmacy" style="width:80px; margin-bottom:10px;">
+      <h3>Pharmacy</h3>
+      <p>On-site pharmacy providing quality medications and consultations.</p>
+    </div>
+
+    <!-- Service 3 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Surgery" style="width:80px; margin-bottom:10px;">
+      <h3>Surgery</h3>
+      <p>Modern surgical facilities for both minor and major operations.</p>
+    </div>
+
+    <!-- Service 4 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://img.icons8.com/color/100/dental-crown.png" alt="Dentistry" style="width:80px; margin-bottom:10px;">
+      <h3>Dentistry</h3>
+      <p>Complete dental care including cleaning, filling, and oral surgery.</p>
+    </div>
+
+    <!-- Service 5 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://cdn-icons-png.flaticon.com/512/2966/2966487.png" alt="Pediatrics" style="width:80px; margin-bottom:10px;">
+      <h3>Pediatrics</h3>
+      <p>Specialized care for infants, children, and adolescents.</p>
+    </div>
+
+    <!-- Service 6 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://cdn-icons-png.flaticon.com/512/2966/2966485.png" alt="Maternity" style="width:80px; margin-bottom:10px;">
+      <h3>Maternity</h3>
+      <p>Safe delivery services, prenatal and postnatal care for mothers.</p>
+    </div>
+
+    <!-- Service 7 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://cdn-icons-png.flaticon.com/512/2966/2966480.png" alt="Radiology" style="width:80px; margin-bottom:10px;">
+      <h3>Radiology</h3>
+      <p>Advanced imaging services including X-ray, CT scan, and ultrasound.</p>
+    </div>
+
+    <!-- Service 8 -->
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+      <img src="https://img.icons8.com/color/100/mental-health.png" alt="Mental Health" style="width:80px; margin-bottom:10px;">
+      <h3>Mental Health</h3>
+      <p>Counseling and psychiatric services to support emotional well-being.</p>
+    </div>
+
+    <div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+  <img src="https://cdn-icons-png.flaticon.com/512/2966/2966486.png" alt="Eye Care" style="width:80px; margin-bottom:10px;">
+  <h3>Eye Care</h3>
+  <p>Comprehensive eye exams, surgery, and treatment for all vision problems.</p>
+</div>
+
+<div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+  <img src="https://cdn-icons-png.flaticon.com/512/2966/2966484.png" alt="Emergency" style="width:80px; margin-bottom:10px;">
+  <h3>Emergency Care</h3>
+  <p>24/7 emergency services with quick response and life-saving treatment.</p>
+</div>
+
+<div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+  <img src="https://cdn-icons-png.flaticon.com/512/4320/4320343.png" alt="Physiotherapy" style="width:80px; margin-bottom:10px;">
+  <h3>Physiotherapy</h3>
+  <p>Rehabilitation services to help patients recover strength and mobility.</p>
+</div>
+
+<div style="background:#fff; padding:20px; border-radius:10px; box-shadow:0 2px 5px rgba(0,0,0,0.1);">
+  <img src="https://cdn-icons-png.flaticon.com/512/2966/2966489.png" alt="Laboratory" style="width:80px; margin-bottom:10px;">
+  <h3>Laboratory</h3>
+  <p>Full diagnostic services including blood tests, urine analysis, and more.</p>
+</div>
+
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact Us</h2>
+  <p>Email: info@citycarehospital.com | Phone: +1 (213) 555-6789</p>
+  <p>Address: 456 Wellness Avenue, Los Angeles, CA, USA</p>
+</section>
+
+<section id="faqs" style="padding:40px; max-width:800px; margin:auto;">
+  <h2 style="text-align:center;">FAQs</h2>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      What services does the hospital provide? <span class="arrow">&#9662;</span>
+    </button>
+    <div class="faq-answer">
+      <p>We provide emergency care, outpatient services, surgeries, maternity care, pediatrics, and specialized treatments using modern facilities.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      Do you accept insurance? <span class="arrow">&#9662;</span>
+    </button>
+    <div class="faq-answer">
+      <p>Yes, we accept most major insurance providers. Please contact our billing office for details on your coverage.</p>
+    </div>
+  </div>
+
+  <div class="faq-item">
+    <button class="faq-question">
+      How can I book an appointment? <span class="arrow">&#9662;</span>
+    </button>
+    <div class="faq-answer">
+      <p>You can book an appointment online via our website or by calling our reception desk during working hours.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CSS -->
+<style>
+  .faq-item {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .faq-question {
+    width: 100%;
+    padding: 15px;
+    font-size: 1.1em;
+    text-align: left;
+    background: #f1f1f1;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .faq-answer {
+    display: none;
+    padding: 15px;
+    background: #fff;
+    font-size: 0.95em;
+  }
+
+  .faq-question.active .arrow {
+    transform: rotate(180deg);
+  }
+
+  .arrow {
+    transition: transform 0.3s ease;
+  }
+</style>
+
+<!-- JavaScript -->
+<script>
+  const questions = document.querySelectorAll(".faq-question");
+
+  questions.forEach(q => {
+    q.addEventListener("click", () => {
+      q.classList.toggle("active");
+
+      const answer = q.nextElementSibling;
+      if (answer.style.display === "block") {
+        answer.style.display = "none";
+      } else {
+        answer.style.display = "block";
+      }
+    });
+  });
+</script>
+  <script>
+    function toggleMenu() {
+      let menu = document.getElementById("menu");
+      menu.classList.toggle("showing");
+    }
+  </script>
+
+<footer style="background:#010e14; color:white; text-align:center; padding:15px; margin-top:40px;">
+  <p>&copy; 2025 LA Medical Center. All rights reserved.</p>
+  
+  <section id="follow" style="text-align:center; margin:40px 0;">
+  <h2>Follow Us</h2>
+  <p>Stay connected through our social platforms:</p>
+  
+  <a href="https://x.com/chuks_nnamdi8?t=Dq-sP27O5qk2seP0MyzVXg&s=09" target="_blank" style="margin:10px; font-size:2em; color:#1DA1F2;">
+    <i class="fab fa-x-twitter"></i>
+  </a>
+  
+  <a href="https://www.instagram.com/is.all.in.de.mind?igsh=MTlzZmw4Zmozc2ZvbQ==" target="_blank" style="margin:10px; font-size:2em; color:#E4405F;">
+    <i class="fab fa-instagram"></i>
+  </a>
+  
+  <a href="https://link.me/chuks.ihuoma" target="_blank" style="margin:10px; font-size:2em; color:#0A66C2;">
+    <i class="fab fa-linkedin"></i>
+  </a>
+</section>
+  
+  <button onclick="scrollToTop()" style="margin-top:10px; padding:8px 16px; border:none; border-radius:6px; cursor:pointer; background:#ffd700; color:#000;">
+    Back to Top
+  </button>
+</footer>
+
+<script>
+  function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
